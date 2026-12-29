@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="solana-gradient" x1="5" y1="27" x2="27" y2="5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9945ff"/>
+      <stop offset="1" stop-color="#14f195"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="#15151c"/>
+  <g fill="url(#solana-gradient)">
+    <path d="M9 9h15l-3 3H6z"/>
+    <path d="M6 15h15l3 3H9z"/>
+    <path d="M9 21h15l-3 3H6z"/>
+  </g>
+</svg>

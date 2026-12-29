@@ -1,0 +1,16 @@
+{
+  "result": {
+    "count": "2",
+    "playlists_loop": [
+      {
+        "id": 217048,
+        "playlist": "liked"
+      },
+      {
+        "id": "42",
+        "playlist": "Музыка & джаз",
+        "url": "file:///music/Музыка & джаз.m3u"
+      }
+    ]
+  }
+}

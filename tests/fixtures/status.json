@@ -1,0 +1,19 @@
+{
+  "result": {
+    "playlist_cur_index": 10,
+    "playlist_tracks": 21,
+    "playlist_timestamp": 1798470990.01711,
+    "playlist_loop": [
+      {
+        "artist": "Queensryche",
+        "title": "Take Hold Of The Flame",
+        "id": 226404,
+        "album": "Empire",
+        "playlist index": 10,
+        "duration": 310.92
+      }
+    ],
+    "mode": "play",
+    "player_connected": 1
+  }
+}

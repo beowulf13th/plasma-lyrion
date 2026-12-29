@@ -1,0 +1,186 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Lyrion Control 1.2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-28 00:00+0300\n"
+"Last-Translator: Lyrion Control contributors\n"
+"Language-Team: Russian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Lyrion Control"
+msgstr "Lyrion Control"
+
+msgid "Open Lyrion Control"
+msgstr "Открыть Lyrion Control"
+
+msgid "Previous track"
+msgstr "Предыдущая композиция"
+
+msgid "Next track"
+msgstr "Следующая композиция"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Play"
+msgstr "Воспроизвести"
+
+msgid "Unknown track"
+msgstr "Неизвестная композиция"
+
+msgid "Playing"
+msgstr "Воспроизведение"
+
+msgid "Paused"
+msgstr "Пауза"
+
+msgid "Stopped"
+msgstr "Остановлено"
+
+msgid "No data"
+msgstr "Нет данных"
+
+msgid "Set the Lyrion server address in the widget settings."
+msgstr "Укажите адрес сервера Lyrion в настройках виджета."
+
+msgid "Connecting…"
+msgstr "Подключение…"
+
+msgid "Player unavailable"
+msgstr "Плеер недоступен"
+
+msgid "Connected"
+msgstr "Подключено"
+
+msgid "Current playlist"
+msgstr "Текущий список"
+
+msgid "Playlists"
+msgstr "Плейлисты"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Server address:"
+msgstr "Адрес сервера:"
+
+msgid "Lyrion server address"
+msgstr "Адрес сервера Lyrion"
+
+msgid "Enter a valid HTTP or HTTPS server address."
+msgstr "Введите корректный адрес сервера HTTP или HTTPS."
+
+msgid "Polling interval (ms):"
+msgstr "Интервал опроса (мс):"
+
+msgid "Request timeout (ms):"
+msgstr "Тайм-аут запроса (мс):"
+
+msgid "Saved playlists"
+msgstr "Сохранённые плейлисты"
+
+msgid "Refresh playlists"
+msgstr "Обновить плейлисты и миксы"
+
+msgid "Random mixes"
+msgstr "Произвольные миксы"
+
+msgid "Tracks"
+msgstr "Композиции"
+
+msgid "Albums"
+msgstr "Альбомы"
+
+msgid "Artists"
+msgstr "Исполнители"
+
+msgid "Years"
+msgstr "Годы"
+
+msgid "Works"
+msgstr "Произведения"
+
+msgid "There are no saved playlists or random mixes"
+msgstr "На сервере нет сохранённых плейлистов или произвольных миксов"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Select player"
+msgstr "Выберите плеер"
+
+msgid "There are no saved playlists on the server"
+msgstr "На сервере нет сохранённых плейлистов"
+
+msgid "Unnamed player"
+msgstr "Плеер без имени"
+
+msgid "Unavailable"
+msgstr "недоступен"
+
+msgid "Controlled Lyrion player"
+msgstr "Управляемый плеер Lyrion"
+
+msgid "Open widget settings"
+msgstr "Открыть настройки виджета"
+
+msgid "Refresh current playlist"
+msgstr "Обновить текущий список"
+
+msgid "Current playlist is empty"
+msgstr "Текущий список воспроизведения пуст"
+
+msgid "Unnamed playlist"
+msgstr "Плейлист без названия"
+
+msgid "Replace current queue and play %1"
+msgstr "Заменить текущую очередь и воспроизвести %1"
+
+msgid "Replace current queue and play"
+msgstr "Заменить текущую очередь и воспроизвести"
+
+msgid "Replace current queue and start random mix"
+msgstr "Заменить текущую очередь и запустить произвольный микс"
+
+msgid "The server returned an invalid response."
+msgstr "Сервер вернул некорректный ответ."
+
+msgid "Could not connect to Lyrion. Check the server address and network."
+msgstr "Не удалось подключиться к Lyrion. Проверьте адрес сервера и сеть."
+
+msgid "Could not change the playback state."
+msgstr "Не удалось изменить состояние воспроизведения."
+
+msgid "Could not switch to the previous track."
+msgstr "Не удалось переключиться на предыдущую композицию."
+
+msgid "Could not switch to the next track."
+msgstr "Не удалось переключиться на следующую композицию."
+
+msgid "Could not start the playlist."
+msgstr "Не удалось запустить плейлист."
+
+msgid "Could not start the random mix."
+msgstr "Не удалось запустить произвольный микс."
+
+msgid "Media keys:"
+msgstr "Медиаклавиши:"
+
+msgid "Integrate with KDE media keys (MPRIS)"
+msgstr "Управление с медиаклавиш KDE (MPRIS)"
+
+msgid "Requires the lyrioncontrol-mpris helper."
+msgstr "Требуется помощник lyrioncontrol-mpris."
+
+msgid "Could not start the MPRIS helper. Check its installation."
+msgstr "Не удалось запустить MPRIS-помощник. Проверьте его установку."

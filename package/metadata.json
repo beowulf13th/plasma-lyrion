@@ -1,0 +1,24 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "me@maksimvoloshin.ru?subject=Lyrion%20Plasma%20Control",
+                "Name": "Maksim Voloshin"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Control playback on a Lyrion Music Server player",
+        "Description[ru]": "Управление воспроизведением на плеере Lyrion Music Server",
+        "EnabledByDefault": true,
+        "Icon": "audio-headphones",
+        "Id": "ru.maksimvoloshin.lyrioncontrol",
+        "License": "GPL-3.0",
+        "Name": "Lyrion Control",
+        "Name[ru]": "Lyrion Control",
+        "Version": "1.2.0",
+        "Website": "https://github.com/beowulf13th/plasma-lyrion",
+        "BugReportUrl": "https://github.com/beowulf13th/plasma-lyrion/issues"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

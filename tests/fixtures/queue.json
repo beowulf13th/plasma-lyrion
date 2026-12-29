@@ -1,0 +1,26 @@
+{
+  "result": {
+    "playlist_cur_index": "1",
+    "playlist_tracks": "3",
+    "playlist_timestamp": "1234.5",
+    "playlist_loop": [
+      {
+        "playlist index": "0",
+        "id": "10",
+        "title": "Первая композиция",
+        "artist": "Исполнитель",
+        "duration": "65.9"
+      },
+      {
+        "playlist index": "1",
+        "title": "Remote stream"
+      },
+      {
+        "playlist index": "2",
+        "title": "Third",
+        "album": "Album",
+        "duration": "3723"
+      }
+    ]
+  }
+}

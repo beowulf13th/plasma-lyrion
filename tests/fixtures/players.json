@@ -1,0 +1,21 @@
+{
+  "result": {
+    "players_loop": [
+      {
+        "modelname": "SqueezeLite",
+        "name": "SqueezeLite",
+        "playerid": "ea:b7:c0:2b:04:78",
+        "model": "squeezelite",
+        "connected": 1
+      },
+      {
+        "modelname": "Squeezebox Radio",
+        "name": "Kitchen",
+        "playerid": "00:04:20:12:34:56",
+        "model": "baby",
+        "connected": "0"
+      }
+    ],
+    "count": 2
+  }
+}
